@@ -3,7 +3,7 @@
 ### Turning hard-to-recycle plastic waste into a usable energy resource.
 
 <p align="center">
-  <img src="assets/poster.jpg" alt="Plastic as a Power — Project Poster" width="900">
+  <img width="3300" height="2331" alt="poster_PTP" src="https://github.com/user-attachments/assets/02757bd9-20e3-45d3-98d8-f55a5a0c72ae" />
 </p>
 
 <p align="center">
@@ -493,10 +493,3 @@ plastic-as-a-power/
 <b>Built around a simple question:</b><br><br>
 <em>What if the plastic we throw away could become part of the energy system we build tomorrow?</em>
 </p>
-
-
-
-<img width="3300" height="2331" alt="poster_PTP" src="https://github.com/user-attachments/assets/227b62e6-1703-476c-9630-582f763654af" />
-
-<img width="3300" height="2331" alt="DOC-20260819-WA0003_page-0001" src="https://github.com/user-attachments/assets/cf3f2730-95c6-48d8-8756-722cdac9a5f9" />
-
